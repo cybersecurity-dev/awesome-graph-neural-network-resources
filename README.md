@@ -81,6 +81,46 @@ flowchart TB
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
 </p>
 
+```mermaid
+ishikawa-beta
+  GNN - 12-Month Learning Roadmap
+    Months 1-2: Foundations
+      Graph structures
+      Matrix representations
+      Graph properties
+      Neural networks
+
+    Months 3-4: Message Passing
+      Node embeddings
+      Message aggregation
+      Node updates
+      GCN
+
+    Months 5-6: Core GNN Models
+      GraphSAGE
+      GAT
+      GIN
+      Graph pooling
+
+    Months 7-8: Specialized GNNs
+      Heterogeneous GNNs
+      Relational GNNs
+      Hypergraph GNNs
+      Temporal GNNs
+
+    Months 9-10: Reliable GNNs
+      Over-smoothing
+      Over-squashing
+      Explainability
+      Scalable training
+
+    Months 11-12: GNN Research
+      Graph construction
+      Evaluation design
+      Ablation studies
+      Research project
+```
+
 ## 📖 Contents
 - [Resources](#resources)
     - [Books](#books)
